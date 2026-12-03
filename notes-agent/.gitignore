@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+notes.json
+*.class
+.DS_Store

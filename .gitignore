@@ -1,0 +1,6 @@
+target/
+notes.json
+*.class
+.idea/
+.DS_Store
+.claude/
