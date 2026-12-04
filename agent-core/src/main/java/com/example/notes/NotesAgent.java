@@ -115,7 +115,7 @@ public class NotesAgent {
                 responseParts.add(executeTool(part.functionCall().get()));
             }
             history.add(Content.builder()                                     // send all results back
-                    .role("tool")
+                    .role("user")
                     .parts(responseParts)
                     .build());
         }
